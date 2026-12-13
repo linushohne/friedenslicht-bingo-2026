@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; color: #281e18; background: #fff7e7; font: 1rem/1.45 system-ui, sans-serif; }
+body { margin: 0; }
+main { max-width: 46rem; margin: auto; padding: clamp(.55rem, 3vw, 2rem); }
+header { border-bottom: 1px solid #d6bd99; padding: 1rem 0 .4rem; }
+.eyebrow { font-size: .75rem; font-weight: 750; letter-spacing: .13em; color: #883b23; }
+h1 { margin: .2rem 0; font: bold clamp(1.7rem, 6vw, 3rem)/1.07 Georgia, serif; }
+header p, .note { color: #5a493b; }
+.toolbar { display: flex; justify-content: space-between; gap: .35rem; align-items: center; margin: .55rem 0; }
+#status { font-weight: 700; }
+button { color: inherit; font: inherit; cursor: pointer; }
+button:focus-visible { outline: 3px solid #175949; outline-offset: 2px; }
+#new { border: 1px solid #a87a60; border-radius: .45rem; background: #fffdf6; padding: .5rem .65rem; min-height: 44px; }
+#board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.28rem, 1.4vw, .65rem); }
+#board button { min-width: 0; min-height: clamp(5.5rem, 17vw, 8rem); padding: clamp(.21rem, 1.35vw, .8rem); background: #fffdf6; border: 1px solid #bea381; border-radius: .45rem; font-weight: 650; font-size: clamp(.69rem, 2.8vw, 1rem); line-height: 1.23; overflow-wrap: anywhere; hyphens: auto; }
+#board button[aria-pressed="true"] { background: #843620; color: #fff; border-color: #843620; }
+#board button[aria-pressed="true"]::before { content: '✓'; display: block; margin-bottom: .2rem; }
+#board button.winning { background: #235545; border-color: #235545; }
+.note { font-size: .85rem; }
